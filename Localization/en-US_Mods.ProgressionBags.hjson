@@ -1,0 +1,31 @@
+Items: {
+	ClothBag: {
+		DisplayName: Slime Bag
+		Tooltip: Gooey, but surprisingly roomy
+	}
+
+	LeatherBag: {
+		DisplayName: Evil Bag
+		Tooltip: Woven from wretched fibers
+	}
+
+	SilverBag: {
+		DisplayName: Hell Bag
+		Tooltip: Forged in infernal heat
+	}
+
+	HellstoneBag: {
+		DisplayName: Hallowed Bag
+		Tooltip: Blessed with sacred space
+	}
+
+	HallowedBag: {
+		DisplayName: Radiant Bag
+		Tooltip: Glowing with holy light
+	}
+
+	LuminiteBag: {
+		DisplayName: Luminite Bag
+		Tooltip: A pocket of pure starlight
+	}
+}

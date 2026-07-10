@@ -1,0 +1,3 @@
+displayName = Progression Bags
+author = wikto
+version = 0.1

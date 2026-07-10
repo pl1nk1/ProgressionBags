@@ -1,0 +1,5 @@
+Adds craftable storage bags with six progression tiers.
+
+Right-click a bag to open it and store items inside. Higher tiers hold more, and each is crafted by upgrading the previous bag - your stored items carry over to the new bag automatically.
+
+You cannot put a bag inside a bag.
